@@ -16,7 +16,7 @@ class Solution {
                 lst.add(x);
             }
         }
-        lst.sort(null);
+       lst.sort(null);
         return lst;
     }
 }
